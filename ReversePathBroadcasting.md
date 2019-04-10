@@ -1,4 +1,4 @@
-# Reverse Path Broadcasting
+# Algorithm
 * To distribute the content to specific locations in the city.
 * We first choose a bus-stop which has maximum number of trips to start.
 * This bus-stop is chosen as the starting point for content distribution.
