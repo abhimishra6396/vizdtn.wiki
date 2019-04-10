@@ -4,4 +4,6 @@ Welcome to the vizdtn wiki!
 
 ## Algorithm 1:
 
-* We first choose the stop with Max number of trips to start
+* We first choose the stop with Max number of trips to start.
+* That stop is chosen as the stop to start the distribution.
+* 
